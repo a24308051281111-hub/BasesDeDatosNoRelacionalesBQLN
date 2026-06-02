@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Jua:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <title>Hospital Grace - Registros Reales del Sistema</title>
+</head>
+<body>
+
+<header>
+    <h1>Registros Generales - Hospital Grace</h1>
+    <img width="180" align="center" src="logosinfondo.png" alt="Logo Hospital Grace">
+    <p>Visualización de los documentos de MongoDB cargados desde Firebase Studio.</p>
+</header>
+
+<div class="main-layout">
+    <nav class="sidebar">
+        <button class="nav-btn active" onclick="showScreen('table-pacientes')">👤 Tabla: pacientes</button>
+        <button class="nav-btn" onclick="showScreen('table-medicos')">🩺 Tabla: medicos</button>
+        <button class="nav-btn" onclick="showScreen('table-citas')">📅 Tabla: citas</button>
+        <button class="nav-btn" onclick="showScreen('table-farmacia')">💊 Tabla: farmacia</button>
+        <button class="nav-btn" onclick="showScreen('table-hospitalizacion')">🛏️ Tabla: hospitalizacion</button>
+        <button class="nav-btn" onclick="showScreen('table-laboratorio')">🔬 Tabla: laboratorio</button>
+        <a href="index.html" class="btn-back">⬅️ Volver al Inicio</a>
+    </nav>
+
+    <main class="content-area">
+        
+        <div id="table-pacientes" class="table-card screen active">
+            <h2>📋 Colección: pacientes</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>_id (ObjectId)</th>
+                            <th>nombre</th>
+                            <th>edad</th>
+                            <th>genero</th>
+                            <th>ciudad</th>
+                            <th>alergias</th>
+                            <th>contacto_emergencia</th>
+                            <th>sangre</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>69bd723ef3133d80b1e6af66</td><td>Juan Pérez</td><td>45</td><td>Masc</td><td>Madrid Centro</td><td>["Penicilina"]</td><td>Ana Pérez</td><td>O+</td></tr>
+                        <tr><td>69bd723ef3133d80b1e6af67</td><td>María García</td><td>31</td><td>Fem</td><td>Barcelona</td><td>[]</td><td>José García</td><td>A-</td></tr>
+                        <tr><td>69bd723ef3133d80b1e6af68</td><td>Carlos López</td><td>12</td><td>Masc</td><td>Valencia</td><td>["Polen"]</td><td>Ramiro López</td><td>O+</td></tr>
+                        <tr><td>69bd723ef3133d80b1e6af69</td><td>Ana Martínez</td><td>68</td><td>Fem</td><td>Sevilla</td><td>["Aspirina"]</td><td>Rosa M.</td><td>B-</td></tr>
+                        <tr><td>69bd723ef3133d80b1e6af6b</td><td>Elena Ruiz</td><td>38</td><td>Fem</td><td>Málaga Este</td><td>[]</td><td>Carmen R.</td><td>B+</td></tr>
+                        <tr><td>69bd723ef3133d80b1e6af6c</td><td>Pedro Gómez</td><td>50</td><td>Masc</td><td>Bilbao</td><td>["Ácaros"]</td><td>Sofía G.</td><td>A+</td></tr>
+                        <tr><td>69e02536fbfaadd8bba33185c</td><td>Sofía Vega</td><td>28</td><td>Fem</td><td>Valencia</td><td>Polvo</td><td>Ricardo Vega</td><td>A+</td></tr>
+                        <tr><td>69e02536fbfaadd8bba33185d</td><td>Miguel Ángel</td><td>55</td><td>Masc</td><td>Sevilla</td><td>Ninguna</td><td>Carmen Ángel</td><td>O-</td></tr>
+                        <tr><td>69e02536fbfaadd8bba33185e</td><td>Lucía Méndez</td><td>19</td><td>Fem</td><td>Bilbao</td><td>Látex</td><td>Andrés Méndez</td><td>AB+</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div id="table-medicos" class="table-card screen">
+            <h2>📋 Colección: medicos</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>_id (ObjectId)</th>
+                            <th>nombre</th>
+                            <th>especialidad</th>
+                            <th>consultorio</th>
+                            <th>turno</th>
+                            <th>costo_consulta</th>
+                            <th>experiencia</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>69bd724af3133d80b1e6af6c</td><td>Roberto Gómez</td><td>Cardiología</td><td>101</td><td>Mañana</td><td>125</td><td>15</td></tr>
+                        <tr><td>69bd724af3133d80b1e6af6f</td><td>Elena Torres</td><td>Pediatría</td><td>202-B</td><td>Tarde</td><td>80</td><td>8</td></tr>
+                        <tr><td>69bd724af3133d80b1e6af70</td><td>Marcos Paz</td><td>Traumatología</td><td>105</td><td>Mañana</td><td>100</td><td>13</td></tr>
+                        <tr><td>69bd724af3133d80b1e6af71</td><td>Julia Sanz</td><td>Ginecología</td><td>304</td><td>Mañana</td><td>90</td><td>10</td></tr>
+                        <tr><td>69bd724af3133d80b1e6af72</td><td>Iván Soto</td><td>Neurología</td><td>203</td><td>Tarde</td><td>160</td><td>20</td></tr>
+                        <tr><td>69bd724af3133d80b1e6af73</td><td>Clara Ríos</td><td>Dermatología</td><td>111</td><td>Mañana</td><td>85</td><td>5</td></tr>
+                        <tr><td>69e025bbfbfaadd8bba33185f</td><td>Fernando Soler</td><td>Oftalmología</td><td>401</td><td>Tarde</td><td>95</td><td>14</td></tr>
+                        <tr><td>69e025bbfbfaadd8bba331860</td><td>Patricia Luna</td><td>Psiquiatría</td><td>305</td><td>Mañana</td><td>110</td><td>9</td></tr>
+                        <tr><td>69e025bbfbfaadd8bba331861</td><td>Ricardo Peña</td><td>Urología</td><td>110</td><td>Noche</td><td>130</td><td>18</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div id="table-citas" class="table-card screen">
+            <h2>📋 Colección: citas</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>_id (ObjectId)</th>
+                            <th>paciente</th>
+                            <th>medico</th>
+                            <th>fecha</th>
+                            <th>motivo</th>
+                            <th>urgencia</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>69bd7255f3133d80b1e6af76</td><td>Juan Pérez</td><td>Roberto Gómez</td><td>2024-03-10T09:00:00</td><td>Dolor torácico agudo</td><td>5</td></tr>
+                        <tr><td>69bd7255f3133d80b1e6af77</td><td>María García</td><td>Julia Sanz</td><td>2024-03-10T10:30:00</td><td>Control prenatal</td><td>2</td></tr>
+                        <tr><td>69bd7255f3133d80b1e6af78</td><td>Carlos López</td><td>Elena Torres</td><td>2024-03-15T11:00:00Z</td><td>Fiebre alta</td><td>3</td></tr>
+                        <tr><td>69bd7255f3133d80b1e6af79</td><td>Ana Martínez</td><td>Hugo Luna</td><td>2024-03-11T16:00:00</td><td>Receta crónica</td><td>1</td></tr>
+                        <tr><td>69bd7255f3133d80b1e6af7a</td><td>Luis Rodríguez</td><td>Marcos Paz</td><td>2024-03-12T08:30:00</td><td>Revisión de rodilla</td><td>2</td></tr>
+                        <tr><td>69bd7255f3133d80b1e6af7c</td><td>Pedro Gómez</td><td>Roberto Gómez</td><td>2024-03-13T09:30:00</td><td>Post-infarto</td><td>4</td></tr>
+                        <tr><td>69e025cdfbfaadd8bba331862</td><td>Sofía Vega</td><td>Elena Torres</td><td>2024-03-14</td><td>Control de alergia</td><td>2</td></tr>
+                        <tr><td>69e025cdfbfaadd8bba331863</td><td>Miguel Ángel</td><td>Marcos Paz</td><td>2024-03-14</td><td>Dolor lumbar</td><td>3</td></tr>
+                        <tr><td>69e025cdfbfaadd8bba331864</td><td>Lucía Méndez</td><td>Clara Ríos</td><td>2024-03-15</td><td>Consulta acné</td><td>1</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div id="table-farmacia" class="table-card screen">
+            <h2>📋 Colección: farmacia</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>_id (ObjectId)</th>
+                            <th>producto</th>
+                            <th>stock</th>
+                            <th>precio</th>
+                            <th>proveedor</th>
+                            <th>vencimiento</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>69bd727df3133d80b1e6af86</td><td>Enalapril</td><td>450</td><td>10</td><td>PharmaCorp</td><td>2026-12-01</td></tr>
+                        <tr><td>69bd727df3133d80b1e6af87</td><td>Amoxicilina</td><td>200</td><td>26</td><td>BioGen</td><td>2025-08-15</td></tr>
+                        <tr><td>69bd727df3133d80b1e6af88</td><td>Ibuprofeno</td><td>350</td><td>12</td><td>HealthSA Global</td><td>2027-01-20</td></tr>
+                        <tr><td>69bd727df3133d80b1e6af89</td><td>Omeprazol</td><td>400</td><td>15</td><td>Gastric</td><td>2026-06-10</td></tr>
+                        <tr><td>69bd727df3133d80b1e6af8a</td><td>Loratadina</td><td>280</td><td>18</td><td>AlerFree</td><td>2026-11-30</td></tr>
+                        <tr><td>69bd727df3133d80b1e6af8b</td><td>Aspirina</td><td>500</td><td>8</td><td>PharmaCorp</td><td>2026-05-15</td></tr>
+                        <tr><td>69e025d6fbfaadd8bba331865</td><td>Cetirizina</td><td>400</td><td>12</td><td>AlerFree</td><td>2026-08-20</td></tr>
+                        <tr><td>69e025d6fbfaadd8bba331866</td><td>Diclofenaco</td><td>250</td><td>18</td><td>PharmaCorp</td><td>2025-11-15</td></tr>
+                        <tr><td>69e025d6fbfaadd8bba331867</td><td>Metformina</td><td>500</td><td>22</td><td>BioGen</td><td>2027-02-10</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div id="table-hospitalizacion" class="table-card screen">
+            <h2>📋 Colección: hospitalizacion</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>_id (ObjectId)</th>
+                            <th>paciente</th>
+                            <th>cama</th>
+                            <th>piso</th>
+                            <th>dieta</th>
+                            <th>ingreso</th>
+                            <th>equipo</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>69bd7265f3133d80b1e6af7c</td><td>Juan Pérez</td><td>101</td><td>1</td><td>Blanda</td><td>2024-03-10</td><td>Monitor Cardíaco</td></tr>
+                        <tr><td>69bd7265f3133d80b1e6af7f</td><td>Ana Martínez</td><td>206</td><td>2</td><td>Líquida</td><td>2024-03-11</td><td>Bomba de Infusión</td></tr>
+                        <tr><td>69bd7265f3133d80b1e6af80</td><td>Pedro Gómez</td><td>102</td><td>1</td><td>General</td><td>2024-03-13</td><td>Oxígeno Portátil</td></tr>
+                        <tr><td>69bd7265f3133d80b1e6af81</td><td>María García</td><td>304</td><td>4</td><td>General</td><td>2024-03-10</td><td>Monitor Fetal</td></tr>
+                        <tr><td>69bd7265f3133d80b1e6af82</td><td>Carlos López</td><td>210</td><td>2</td><td>Infantil especial</td><td>2024-03-11</td><td>Nebulizador</td></tr>
+                        <tr><td>69bd7265f3133d80b1e6af83</td><td>Luis Rodríguez</td><td>108</td><td>1</td><td>Alta en Proteínas</td><td>2024-03-12</td><td>Soporte de Tracción</td></tr>
+                        <tr><td>69e025e6fbfaadd8bba331868</td><td>Sofía Vega</td><td>215</td><td>2</td><td>General</td><td><span class="null-value">(NULL)</span></td><td>Nebulizador</td></tr>
+                        <tr><td>69e025e6fbfaadd8bba331869</td><td>Miguel Ángel</td><td>110</td><td>1</td><td>Baja en grasas</td><td><span class="null-value">(NULL)</span></td><td>Monitor de signos</td></tr>
+                        <tr><td>69e025e6fbfaadd8bba33186a</td><td>Lucía Méndez</td><td>405</td><td>4</td><td>Ayuno</td><td><span class="null-value">(NULL)</span></td><td>Bomba de infusión</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <div id="table-laboratorio" class="table-card screen">
+            <h2>📋 Colección: laboratorio</h2>
+            <div class="table-responsive">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>_id (ObjectId)</th>
+                            <th>paciente</th>
+                            <th>examen</th>
+                            <th>resultado</th>
+                            <th>prioridad</th>
+                            <th>fecha</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>69bd7287f3133d80b1e6afac</td><td>Juan Pérez</td><td>Troponina</td><td>Normal</td><td>Crítica</td><td>2024-03-10</td></tr>
+                        <tr><td>69bd7287f3133d80b1e6afaf</td><td>María García</td><td>Ecografía</td><td>Normal</td><td>Baja</td><td>2024-03-10</td></tr>
+                        <tr><td>69bd7287f3133d80b1e6af90</td><td>Carlos López</td><td>Hemograma Completo</td><td>Leucocitosis</td><td>Alta</td><td>2024-03-11</td></tr>
+                        <tr><td>69bd7287f3133d80b1e6af91</td><td>Ana Martínez</td><td>Glucosa</td><td>110 mg/dL</td><td>Media</td><td>2024-03-12</td></tr>
+                        <tr><td>69bd7287f3133d80b1e6af92</td><td>Luis Rodríguez</td><td>Radiografía</td><td>Fisura sanada</td><td>Media</td><td>2024-03-12</td></tr>
+                        <tr><td>69bd7287f3133d80b1e6af94</td><td>Pedro Gómez</td><td>Colesterol</td><td>240 mg/dL</td><td>Media</td><td>2024-03-13</td></tr>
+                        <tr><td>69e025f2fbfaadd8bba33186b</td><td>Sofía Vega</td><td>Prueba de Alergia</td><td>Positivo Ácaros</td><td>Normal</td><td>2024-03-14</td></tr>
+                        <tr><td>69e025f2fbfaadd8bba33186c</td><td>Miguel Ángel</td><td>Resonancia</td><td>Hernia discal</td><td>Media</td><td>2024-03-14</td></tr>
+                        <tr><td>69e025f2fbfaadd8bba33186d</td><td>Lucía Méndez</td><td>Perfil lipídico</td><td>Pendiente</td><td>Baja</td><td>2024-03-15</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </main>
+</div>
+
+<footer>
+    <p>Hospital Grace - Módulo NoSQL</p>
+    <p>Bretado Quiroz Lia Natalia - Programación | 24308051281111 - 4-J</p>
+</footer>
+
+<script>
+    function showScreen(screenId) {
+        const screens = document.querySelectorAll('.screen');
+        screens.forEach(screen => screen.classList.remove('active'));
+
+        const buttons = document.querySelectorAll('.nav-btn');
+        buttons.forEach(btn => btn.classList.remove('active'));
+
+        document.getElementById(screenId).classList.add('active');
+        event.currentTarget.classList.add('active');
+    }
+</script>
+
+</body>
+<style>
+    * { box-sizing: border-box; }
+
+    body {
+        font-family: "Poppins", sans-serif;
+        background-color: #f0f5f9;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+    }
+
+    header {
+        background-color: #d2e4f1;
+        width: 100%;
+        padding: 15px 0;
+        text-align: center;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    }
+
+    h1 {
+        color: #2a4365;
+        font-family: 'Jua', sans-serif;
+        margin: 0;
+        font-size: 2.4rem;
+    }
+
+    header p {
+        color: #4a5568;
+        margin: 5px 0 0 0;
+        font-size: 14px;
+    }
+
+    .main-layout {
+        display: flex;
+        flex: 1;
+        width: 100%;
+        max-width: 1400px;
+        margin: 30px auto;
+        gap: 30px;
+        padding: 0 20px;
+    }
+
+    .sidebar {
+        width: 280px;
+        background: white;
+        padding: 20px;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(210, 228, 241, 0.5);
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        height: fit-content;
+        border-left: 6px solid #a3c9e8;
+    }
+
+    .nav-btn {
+        background-color: #f7fafc;
+        color: #4a5568;
+        border: 1px solid #e2e8f0;
+        padding: 12px 15px;
+        text-align: left;
+        border-radius: 8px;
+        font-family: "Poppins", sans-serif;
+        font-size: 13px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.2s ease;
+    }
+
+    .nav-btn:hover {
+        background-color: #e6f0fa;
+        color: #2b6cb0;
+        border-color: #bee3f8;
+    }
+
+    .nav-btn.active {
+        background-color: #3182ce;
+        color: white;
+        border-color: #3182ce;
+        font-weight: 600;
+        box-shadow: 0 4px 10px rgba(49, 130, 206, 0.3);
+    }
+
+    .content-area { flex: 1; overflow-x: hidden; }
+    .screen { display: none; }
+    .screen.active { display: block; animation: fadeIn 0.4s ease; }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    .table-card {
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 6px 20px rgba(210, 228, 241, 0.5);
+        border-top: 6px solid #a3c9e8;
+    }
+
+    .table-card h2 {
+        font-family: 'Jua', sans-serif;
+        color: #2c5282;
+        margin-top: 0;
+        margin-bottom: 20px;
+        font-size: 1.4rem;
+        border-bottom: 2px dashed #e2e8f0;
+        padding-bottom: 10px;
+    }
+
+    .table-responsive { width: 100%; overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; text-align: left; font-size: 13px; }
+
+    th {
+        background-color: #ebf8ff;
+        color: #2b6cb0;
+        font-weight: 600;
+        padding: 12px 15px;
+        border-bottom: 2px solid #e2e8f0;
+    }
+
+    td {
+        padding: 12px 15px;
+        border-bottom: 1px solid #edf2f7;
+        color: #4a5568;
+    }
+
+    td:first-child {
+        font-family: 'Courier New', Courier, monospace;
+        color: #718096;
+        font-weight: bold;
+        font-size: 12px;
+    }
+
+    tr:hover { background-color: #f7fafc; }
+
+    .null-value {
+        color: #a0aec0;
+        font-style: italic;
+    }
+
+    .btn-back {
+        text-align: center;
+        margin-top: 15px;
+        color: #718096;
+        text-decoration: none;
+        font-size: 13px;
+        font-weight: 500;
+        padding: 8px 0;
+    }
+
+    .btn-back:hover { color: #2b6cb0; }
+
+    footer {
+        width: 100%;
+        background-color: #e2e8f0;
+        padding: 15px 0;
+        text-align: center;
+        font-size: 13px;
+        color: #4a5568;
+        margin-top: auto;
+    }
+    footer p { margin: 4px 0; }
+</style>
+</html>

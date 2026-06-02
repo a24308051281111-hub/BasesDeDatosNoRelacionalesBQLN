@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Jua:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <title>Hospital Grace - Sistema de Gestión NoSQL</title>
+</head>
+<body>
+
+<main class="welcome-card">
+    <header class="brand-container">
+        <img class="logo-img" src="logosinfondo.png" alt="Logo Hospital Grace" onerror="this.style.display='none'">
+        <h1 class="hospital-title">Hospital Grace</h1>
+        <div class="badge-sub">Módulo de Visualización Integral NoSQL</div>
+    </header>
+
+    <section class="project-info">
+        <p class="description">
+            Bienvenido al panel administrativo centralizado de almacenamiento de datos. 
+            Esta interfaz interactiva permite gestionar, auditar y explorar los documentos indexados en tiempo real dentro del ecosistema de base de datos distribuidas del hospital.
+        </p>
+
+        <div class="student-details">
+            <h3>Datos del Desarrollador</h3>
+            <table class="info-table">
+                <tr>
+                    <td><strong>Estudiante:</strong></td>
+                    <td>Bretado Quiroz Lia Natalia</td>
+                </tr>
+                <tr>
+                    <td><strong>Especialidad / Grupo:</strong></td>
+                    <td>Programación | 4-J</td>
+                </tr>
+                <tr>
+                    <td><strong>Número de Control:</strong></td>
+                    <td>24308051281111</td>
+                </tr>
+                <tr>
+                    <td><strong>Modulo:</strong></td>
+                    <td>MBases de datos NoSQL</td>
+                </tr>
+            </table>
+        </div>
+    </section>
+
+    <div class="action-container">
+        <a href="tablas.html" class="btn-enter">
+             Acceder al Sistema de Tablas
+        </a>
+    </div>
+</main>
+
+<footer>
+    <p>© 2026 Hospital Grace • Centro de Bachillerato Tecnológico Industrial y de Servicios No. 128</p>
+</footer>
+
+</body>
+<style>
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: "Poppins", sans-serif;
+        background-color: #f0f5f9; /* Fondo azul grisáceo claro uniforme */
+        margin: 0;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        color: #4a5568;
+    }
+
+    /* Contenedor tipo Tarjeta de Presentación */
+    .welcome-card {
+        background: white;
+        max-width: 680px;
+        width: 90%;
+        padding: 45px;
+        border-radius: 16px;
+        box-shadow: 0 10px 30px rgba(210, 228, 241, 0.7);
+        border-top: 8px solid #3182ce; /* Detalle superior azul clínico */
+        text-align: center;
+        margin: 30px auto;
+        animation: easeEntrance 0.5s ease-out;
+    }
+
+    @keyframes easeEntrance {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+
+    .brand-container {
+        margin-bottom: 25px;
+    }
+
+    .logo-img {
+        width: 160px;
+        height: auto;
+        margin-bottom: 15px;
+    }
+
+    .hospital-title {
+        font-family: 'Jua', sans-serif;
+        color: #2a4365;
+        font-size: 2.8rem;
+        margin: 0 0 5px 0;
+        letter-spacing: 1px;
+    }
+
+    .badge-sub {
+        background-color: #ebf8ff;
+        color: #2b6cb0;
+        display: inline-block;
+        padding: 6px 16px;
+        border-radius: 20px;
+        font-size: 13px;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+    }
+
+    .description {
+        font-size: 14.5px;
+        line-height: 1.6;
+        color: #64748b;
+        margin-bottom: 30px;
+    }
+
+    /* Contenedor de la Ficha Técnica del Estudiante */
+    .student-details {
+        background-color: #f8fafc;
+        border: 1px dashed #cbd5e1;
+        border-radius: 10px;
+        padding: 20px 25px;
+        margin-bottom: 35px;
+        text-align: left;
+    }
+
+    .student-details h3 {
+        margin-top: 0;
+        margin-bottom: 12px;
+        color: #2c5282;
+        font-size: 15px;
+        font-weight: 600;
+        border-bottom: 1px solid #e2e8f0;
+        padding-bottom: 6px;
+    }
+
+    .info-table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 13.5px;
+    }
+
+    .info-table td {
+        padding: 5px 0;
+        vertical-align: top;
+    }
+
+    .info-table td:first-child {
+        width: 35%;
+        color: #4a5568;
+    }
+
+    .info-table td:last-child {
+        color: #1e293b;
+    }
+
+    /* ESTILO DEL BOTÓN DE ACCESO */
+    .action-container {
+        margin-top: 10px;
+    }
+
+    .btn-enter {
+        display: inline-block;
+        background-color: #3182ce;
+        color: white;
+        text-decoration: none;
+        padding: 15px 35px;
+        border-radius: 8px;
+        font-weight: 600;
+        font-size: 15px;
+        box-shadow: 0 4px 14px rgba(49, 130, 206, 0.4);
+        transition: all 0.2s ease;
+    }
+
+    .btn-enter:hover {
+        background-color: #2b6cb0;
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(49, 130, 206, 0.5);
+    }
+
+    .btn-enter:active {
+        transform: translateY(0);
+    }
+
+    footer {
+        text-align: center;
+        font-size: 11px;
+        color: #94a3b8;
+        margin-bottom: 20px;
+    }
+</style>
+</html>
